@@ -1,0 +1,965 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #faf7ff;
+    color: #45354f;
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   COLORS
+========================= */
+
+:root {
+    --lavender: #a77bc4;
+    --dark-purple: #6d477f;
+    --deep-purple: #51305f;
+    --light-lavender: #eee3f7;
+    --very-light: #faf7ff;
+    --pink-lavender: #f4e8f7;
+    --text: #5f5365;
+}
+
+
+/* =========================
+   WELCOME
+========================= */
+
+.welcome {
+
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 30px;
+
+    background:
+        radial-gradient(circle at 10% 20%, #eadcf5 0%, transparent 30%),
+        radial-gradient(circle at 90% 80%, #f1e2f4 0%, transparent 30%),
+        linear-gradient(135deg, #faf7ff, #f5ecfa);
+}
+
+
+.elephant-icon {
+
+    font-size: 90px;
+
+    animation: elephantFloat 3s ease-in-out infinite;
+
+    margin-bottom: 15px;
+}
+
+
+.small-heading {
+
+    font-size: 14px;
+
+    letter-spacing: 3px;
+
+    color: #8c7398;
+
+    text-transform: uppercase;
+}
+
+
+.welcome h1 {
+
+    font-family: 'Great Vibes', cursive;
+
+    font-size: clamp(80px, 15vw, 140px);
+
+    font-weight: 400;
+
+    color: var(--dark-purple);
+
+    line-height: 1;
+
+    margin: 5px 0;
+}
+
+
+.nickname {
+
+    font-size: 23px;
+
+    font-weight: 600;
+
+    color: var(--deep-purple);
+}
+
+
+.lavender-line {
+
+    margin-top: 18px;
+
+    color: var(--lavender);
+
+    letter-spacing: 10px;
+}
+
+
+.intro {
+
+    margin-top: 25px;
+
+    max-width: 500px;
+
+    line-height: 1.8;
+
+    color: var(--text);
+}
+
+
+button {
+
+    border: none;
+
+    background: var(--dark-purple);
+
+    color: white;
+
+    padding: 15px 32px;
+
+    border-radius: 50px;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    margin-top: 30px;
+
+    box-shadow: 0 12px 30px rgba(109, 71, 127, 0.25);
+
+    transition: 0.3s;
+}
+
+
+button:hover {
+
+    transform: translateY(-4px);
+
+    background: var(--deep-purple);
+
+    box-shadow: 0 18px 35px rgba(109, 71, 127, 0.35);
+}
+
+
+/* =========================
+   HIDDEN
+========================= */
+
+.hidden {
+    display: none;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+
+    min-height: 95vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 60px 25px;
+
+    background:
+        radial-gradient(circle at 20% 20%, #eee0f7, transparent 28%),
+        radial-gradient(circle at 80% 80%, #f0e4f5, transparent 28%),
+        #faf7ff;
+}
+
+
+.elephant-couple {
+
+    font-size: 65px;
+
+    margin-bottom: 20px;
+
+    letter-spacing: 8px;
+}
+
+
+.subtitle {
+
+    color: #9276a1;
+
+    font-size: 14px;
+
+    letter-spacing: 3px;
+
+    text-transform: uppercase;
+}
+
+
+.hero h2 {
+
+    font-family: 'Great Vibes', cursive;
+
+    font-size: clamp(55px, 10vw, 95px);
+
+    font-weight: 400;
+
+    color: var(--dark-purple);
+
+    margin-top: 10px;
+}
+
+
+.hero h3 {
+
+    font-size: 30px;
+
+    font-weight: 500;
+
+    color: var(--deep-purple);
+}
+
+
+.divider {
+
+    margin: 20px;
+
+    color: var(--lavender);
+
+    letter-spacing: 10px;
+}
+
+
+.hero-text {
+
+    max-width: 620px;
+
+    line-height: 1.9;
+
+    color: var(--text);
+
+    font-size: 16px;
+}
+
+
+.scroll-hint {
+
+    margin-top: 60px;
+
+    color: #a789b2;
+
+    font-size: 13px;
+
+    animation: bounce 2s infinite;
+}
+
+
+/* =========================
+   MESSAGE
+========================= */
+
+.message-section {
+
+    padding: 100px 20px;
+
+    display: flex;
+
+    justify-content: center;
+
+    background: white;
+}
+
+
+.message-card {
+
+    max-width: 750px;
+
+    text-align: center;
+
+    padding: 60px 45px;
+
+    background: linear-gradient(145deg, #fbf8ff, #f4eafa);
+
+    border-radius: 35px;
+
+    border: 1px solid #e4d4ed;
+
+    box-shadow: 0 25px 70px rgba(91, 55, 105, 0.10);
+}
+
+
+.card-elephant {
+
+    font-size: 55px;
+
+    margin-bottom: 10px;
+}
+
+
+.message-card h2 {
+
+    font-family: 'Great Vibes', cursive;
+
+    font-size: 60px;
+
+    font-weight: 400;
+
+    color: var(--dark-purple);
+}
+
+
+.message-card p {
+
+    margin-top: 22px;
+
+    line-height: 1.9;
+
+    color: var(--text);
+}
+
+
+.message-card strong {
+
+    color: var(--dark-purple);
+}
+
+
+.special-line {
+
+    margin-top: 30px;
+
+    padding: 20px;
+
+    border-radius: 20px;
+
+    background: rgba(167, 123, 196, 0.12);
+
+    color: var(--deep-purple);
+
+    font-weight: 500;
+
+    line-height: 1.8;
+}
+
+
+.signature {
+
+    font-family: 'Great Vibes', cursive;
+
+    font-size: 34px;
+
+    color: var(--dark-purple) !important;
+}
+
+
+/* =========================
+   MEMORIES
+========================= */
+
+.memories {
+
+    padding: 100px 20px;
+
+    text-align: center;
+
+    background: #faf7ff;
+}
+
+
+.memories h2 {
+
+    font-family: 'Great Vibes', cursive;
+
+    font-size: clamp(50px, 8vw, 75px);
+
+    font-weight: 400;
+
+    color: var(--dark-purple);
+
+    margin-top: 5px;
+}
+
+
+.memory-intro {
+
+    color: var(--text);
+
+    margin-top: 10px;
+}
+
+
+.photo-gallery {
+
+    max-width: 1050px;
+
+    margin: 55px auto 0;
+
+    display: grid;
+
+    grid-template-columns: repeat(6, 1fr);
+
+    gap: 30px;
+
+    align-items: center;
+}
+
+
+/* Five photos */
+
+.photo-card {
+
+    background: white;
+
+    padding: 12px 12px 20px;
+
+    border-radius: 5px;
+
+    box-shadow: 0 18px 45px rgba(78, 50, 90, 0.12);
+
+    transition: 0.4s;
+
+    position: relative;
+}
+
+
+.photo-card img {
+
+    width: 100%;
+
+    height: 280px;
+
+    object-fit: cover;
+
+    display: block;
+
+    border-radius: 3px;
+}
+
+
+.photo-card p {
+
+    margin-top: 14px;
+
+    font-family: 'Great Vibes', cursive;
+
+    font-size: 25px;
+
+    color: var(--deep-purple);
+}
+
+
+.photo-number {
+
+    position: absolute;
+
+    top: -12px;
+
+    right: -12px;
+
+    width: 38px;
+
+    height: 38px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    border-radius: 50%;
+
+    background: var(--dark-purple);
+
+    color: white;
+
+    font-size: 12px;
+
+    z-index: 2;
+}
+
+
+/* Layout */
+
+.card1 {
+    grid-column: 1 / 3;
+    transform: rotate(-3deg);
+}
+
+.card2 {
+    grid-column: 3 / 5;
+    transform: rotate(3deg);
+}
+
+.card3 {
+    grid-column: 5 / 7;
+    transform: rotate(-2deg);
+}
+
+.card4 {
+    grid-column: 2 / 4;
+    transform: rotate(3deg);
+}
+
+.card5 {
+    grid-column: 4 / 6;
+    transform: rotate(-3deg);
+}
+
+
+.photo-card:hover {
+
+    transform: translateY(-12px) rotate(0deg);
+
+    box-shadow: 0 25px 55px rgba(78, 50, 90, 0.18);
+}
+
+
+/* =========================
+   ELEPHANT SECTION
+========================= */
+
+.elephant-section {
+
+    min-height: 65vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 80px 25px;
+
+    background:
+        radial-gradient(circle at center, #eadcf5, transparent 55%),
+        #f7effa;
+}
+
+
+.big-elephant {
+
+    font-size: 110px;
+
+    animation: elephantFloat 3s ease-in-out infinite;
+}
+
+
+.elephant-section h2 {
+
+    font-family: 'Great Vibes', cursive;
+
+    font-size: clamp(50px, 8vw, 75px);
+
+    font-weight: 400;
+
+    color: var(--dark-purple);
+
+    margin-top: 20px;
+}
+
+
+.elephant-section p {
+
+    max-width: 550px;
+
+    line-height: 1.8;
+
+    color: var(--text);
+
+    margin-top: 15px;
+}
+
+
+.elephant-family {
+
+    margin-top: 35px;
+
+    font-size: 45px;
+
+    letter-spacing: 15px;
+}
+
+
+/* =========================
+   FINAL
+========================= */
+
+.final-section {
+
+    min-height: 90vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 70px 25px;
+
+    background:
+        radial-gradient(circle at 15% 25%, #eadcf5, transparent 30%),
+        radial-gradient(circle at 85% 75%, #f0e2f4, transparent 30%),
+        #faf7ff;
+}
+
+
+.final-elephant {
+
+    font-size: 65px;
+}
+
+
+.final-section h2 {
+
+    font-family: 'Great Vibes', cursive;
+
+    font-size: 75px;
+
+    font-weight: 400;
+
+    color: var(--dark-purple);
+
+    margin-top: 10px;
+}
+
+
+.final-section h3 {
+
+    font-size: 28px;
+
+    color: var(--deep-purple);
+
+    font-weight: 500;
+}
+
+
+.final-text {
+
+    max-width: 600px;
+
+    line-height: 1.9;
+
+    color: var(--text);
+
+    margin-top: 18px;
+}
+
+
+.heart {
+
+    font-size: 55px;
+
+    margin-top: 25px;
+
+    animation: heartbeat 1.5s infinite;
+}
+
+
+.final-section h1 {
+
+    font-family: 'Great Vibes', cursive;
+
+    font-size: clamp(55px, 9vw, 90px);
+
+    font-weight: 400;
+
+    color: var(--dark-purple);
+}
+
+
+.forever {
+
+    color: #846991;
+
+    font-size: 18px;
+
+    font-weight: 500;
+
+    margin-top: 5px;
+}
+
+
+/* =========================
+   FLOATING ELEMENTS
+========================= */
+
+.floating-elephants span {
+
+    position: fixed;
+
+    pointer-events: none;
+
+    opacity: 0.15;
+
+    z-index: 5;
+
+    font-size: 25px;
+
+    animation: floating 8s ease-in-out infinite;
+}
+
+
+.floating-elephants span:nth-child(1) {
+
+    top: 15%;
+    left: 5%;
+}
+
+
+.floating-elephants span:nth-child(2) {
+
+    top: 35%;
+    right: 6%;
+}
+
+
+.floating-elephants span:nth-child(3) {
+
+    bottom: 25%;
+    left: 7%;
+}
+
+
+.floating-elephants span:nth-child(4) {
+
+    bottom: 10%;
+    right: 10%;
+}
+
+
+.flowers span {
+
+    position: fixed;
+
+    pointer-events: none;
+
+    z-index: 5;
+
+    opacity: 0.25;
+
+    animation: floating 7s ease-in-out infinite;
+}
+
+
+.flowers span:nth-child(1) {
+
+    top: 20%;
+    left: 12%;
+}
+
+
+.flowers span:nth-child(2) {
+
+    top: 60%;
+    right: 10%;
+}
+
+
+.flowers span:nth-child(3) {
+
+    bottom: 15%;
+    left: 15%;
+}
+
+
+.flowers span:nth-child(4) {
+
+    top: 10%;
+    right: 20%;
+}
+
+
+.flowers span:nth-child(5) {
+
+    bottom: 35%;
+    right: 5%;
+}
+
+
+/* =========================
+   HEARTS
+========================= */
+
+.floating-heart {
+
+    position: fixed;
+
+    bottom: -30px;
+
+    pointer-events: none;
+
+    z-index: 100;
+
+    animation: rise 4s linear forwards;
+}
+
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes elephantFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+
+@keyframes heartbeat {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(8px);
+    }
+}
+
+
+@keyframes floating {
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-20px) rotate(8deg);
+    }
+}
+
+
+@keyframes rise {
+
+    0% {
+
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+
+    100% {
+
+        opacity: 0;
+
+        transform:
+            translateY(-100vh)
+            scale(1.5);
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 700px) {
+
+    .welcome h1 {
+        font-size: 90px;
+    }
+
+
+    .hero h2 {
+        font-size: 60px;
+    }
+
+
+    .message-card {
+        padding: 40px 22px;
+    }
+
+
+    .message-card h2 {
+        font-size: 50px;
+    }
+
+
+    .photo-gallery {
+
+        display: flex;
+
+        flex-direction: column;
+
+        max-width: 400px;
+    }
+
+
+    .photo-card {
+
+        width: 90%;
+
+        transform: rotate(0deg) !important;
+    }
+
+
+    .photo-card img {
+        height: 350px;
+    }
+
+
+    .elephant-family {
+        font-size: 32px;
+        letter-spacing: 5px;
+    }
+
+
+    .final-section h2 {
+        font-size: 60px;
+    }
+
+}
